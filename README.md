@@ -1,4 +1,4 @@
-SCARF-Backdoor-Detection/
+SHARD-Backdoor-Detection/
 │
 ├── README.md
 ├── requirements.txt
